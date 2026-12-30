@@ -8,6 +8,7 @@ DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 mkdir -p ~/.claude
 ln -s "$DOTFILES_DIR/claude/statusline.sh" ~/.claude/statusline.sh
 ln -s "$DOTFILES_DIR/claude/settings.json" ~/.claude/settings.json
+ln -s "$DOTFILES_DIR/claude/CLAUDE.md" ~/.claude/CLAUDE.md
 claude plugin install obsidian@obsidian-skills
 claude plugin install ponytail@ponytail
 claude plugin install ui-ux-pro-max@ui-ux-pro-max-skill
