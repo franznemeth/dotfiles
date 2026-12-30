@@ -13,3 +13,8 @@ claude plugin install ponytail@ponytail
 claude plugin install ui-ux-pro-max@ui-ux-pro-max-skill
 claude plugin install taste-skill@taste-skill
 npx skills add emilkowalski/skills --skill '*' -g -a claude-code -y
+pipx install "headroom-ai[all]"
+claude plugin install headroom@headroom-marketplace
+pipx install graphifyy
+graphify install
+claude plugin install unslop --marketplace heydamir/unslop
